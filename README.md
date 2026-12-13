@@ -1,8 +1,8 @@
 # Yael Simhi
 
-Étudiante en mathématiques à Sorbonne Université (Jussieu). Je m'intéresse aux mathématiques appliquées à l'intelligence artificielle et à la biologie : statistiques, optimisation, apprentissage automatique et analyse de données.
+Étudiante en deuxième année de double licence Mathématiques-Informatique à Sorbonne Université (Jussieu), depuis septembre 2025. Je m'intéresse aux mathématiques appliquées à l'intelligence artificielle et à la biologie : statistiques, optimisation, apprentissage automatique et analyse de données.
 
-**Je recherche un stage de recherche** en IA, mathématiques appliquées ou biologie computationnelle.
+**Je recherche un stage de recherche de deux mois pour l'été 2027**, en intelligence artificielle, mathématiques appliquées ou biologie computationnelle.
 
 ### Projets
 
@@ -14,3 +14,7 @@
 - **Mathématiques** : algèbre linéaire, analyse, probabilités et statistiques, optimisation, algorithmique et combinatoire
 - **Programmation** : Python (NumPy, Pandas, Matplotlib), Jupyter
 - **Langues** : français, anglais
+
+### Contact
+
+[Yael.Simhi@etu.sorbonne-universite.fr](mailto:Yael.Simhi@etu.sorbonne-universite.fr)
