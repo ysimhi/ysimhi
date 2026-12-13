@@ -1,19 +1,24 @@
-# Yael Simhi
+# Yaël Simhi
 
-Étudiante en deuxième année de double licence Mathématiques-Informatique à Sorbonne Université (Jussieu), depuis septembre 2025. Je m'intéresse aux mathématiques appliquées à l'intelligence artificielle et à la biologie : statistiques, optimisation, apprentissage automatique et analyse de données.
+Second-year student in the joint Mathematics and Computer Science degree at Sorbonne Université (Jussieu), since September 2025. I work on mathematics applied to artificial intelligence and biology: statistics, optimisation, machine learning and data analysis.
 
-**Je recherche un stage de recherche de deux mois pour l'été 2027**, en intelligence artificielle, mathématiques appliquées ou biologie computationnelle.
+**Looking for a two-month research internship in summer 2027**, in AI, applied mathematics or computational biology.
 
-### Projets
+### Projects
 
-- **Optimisation de codons** (dépôt à publier) : un gène peut s'écrire de 10^84 façons ; ce projet calcule la meilleure par programmation dynamique exacte, sous contrainte de motifs interdits et de taux de GC, là où les heuristiques usuelles échouent. Python, automate d'Aho-Corasick, tests contre une énumération exhaustive.
-- [**Science des données**](https://github.com/ysimhi/science-des-donnees) : six notebooks Python, de l'exploration de données jusqu'aux moindres carrés, aux k-moyennes et à la descente de gradient implémentés avec NumPy.
+**Codon optimisation** *(repository coming)* — A protein of 200 amino acids can be written as roughly 10^84 different DNA sequences. This project finds the best one exactly, by dynamic programming, under hard constraints on forbidden motifs and GC content, where the usual greedy heuristic not only loses but gets stuck. Python, Aho-Corasick automaton, verified against exhaustive enumeration.
 
-### Compétences
+**[Data science from scratch](https://github.com/ysimhi/science-des-donnees)** — Six Python notebooks, from exploratory analysis of 10,000 Paris venues to least squares, k-means and gradient descent, each written by hand with NumPy rather than called from a library.
 
-- **Mathématiques** : algèbre linéaire, analyse, probabilités et statistiques, optimisation, algorithmique et combinatoire
-- **Programmation** : Python (NumPy, Pandas, Matplotlib), Jupyter
-- **Langues** : français, anglais
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ysimhi/science-des-donnees/main/figures/01_kmeans_paris.png" width="620" alt="k-means clustering of Paris points of interest">
+</p>
+
+### Skills
+
+- **Mathematics** — linear and bilinear algebra, analysis, probability and statistics, optimisation, discrete mathematics
+- **Programming** — Python (NumPy, pandas, Matplotlib, Jupyter), C (data structures, dynamic allocation)
+- **Languages** — French (native), English
 
 ### Contact
 
